@@ -1,3 +1,7 @@
+# navigatr (development version)
+
+* Updated the maintainer email address to dev@uchidamizuki.com.
+
 # navigatr 0.2.1
 
 - Fix `vec_ptype_abbr()` methods.
